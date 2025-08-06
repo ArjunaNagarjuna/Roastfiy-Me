@@ -1,0 +1,25 @@
+2025-08-06 10:34:02.755143 | Roast | Input: poramb bokuuu | Output: You said: *poramb bokuuu*... and still thought you’d escape a roast? 😏
+2025-08-06 10:40:35.835200 | Roast | Input: lazy | Output: You're not boring, just... *buffering*. ⏳
+2025-08-06 10:41:31.266717 | Roast | Input: disciplane | Output: You're the 'meh' emoji in a world of fire and sparkle. 😑
+2025-08-06 10:41:48.468071 | Roast | Input: fuuny | Output: You're the pause button in an action movie. ⏸️
+2025-08-06 10:42:31.793997 | Roast | Input: pain | Output: You're a floating comment — out of context and overlooked. 💬
+2025-08-06 10:44:14.047247 | Roast | Input: culmzy | Output: You're that one tab in Chrome we forgot to close. 🌐
+2025-08-06 10:45:04.082790 | Roast | Input: dancy | Output: You're a neutral gear in a downhill race. 🚲
+2025-08-06 10:45:34.138980 | Roast | Input: king | Output: You're like a compiler with zero warnings... but no output either. 🧾
+2025-08-06 11:26:36.610764 | Roast | Input: king | Output: You're cheerful like a commit that says 'final', but we all know it's not. 🙃
+2025-08-06 11:26:58.207911 | Roast | Input: king | Output: You're like JavaScript — confusing but popular. 🥴
+2025-08-06 11:27:03.642782 | Roast | Input: king | Output: You're brighter than my screen in a pitch-black terminal. 💡
+2025-08-06 11:27:09.020202 | Roast | Input: I’m coding | Output: You're a vibe — and that vibe is debug mode. 🔍
+2025-08-06 11:27:27.083706 | Roast | Input: king kotha | Output: You're sunshine on a bug-fix Monday. 🌞🐞
+2025-08-06 11:27:31.437189 | Roast | Input: king kotha | Output: You're like JavaScript — confusing but popular. 🥴
+2025-08-06 11:28:01.870195 | Roast | Input: blarry | Output: You're brighter than my LED strip setup. 🎇
+2025-08-06 11:28:06.116392 | Roast | Input: I’m coding | Output: You're like an AI model in training — hopeful, but still inaccurate. 🧠
+2025-08-06 11:29:21.012034 | Roast | Input: king | Output: You're a silent notification. 🔕
+2025-08-06 11:30:43.201816 | Roast | Input: king | Output: You're the dopamine hit after a passing test case. ✅
+2025-08-06 11:30:46.746468 | Roast | Input: king | Output: You're like autocorrect — mostly helpful, sometimes hilarious. 🔤
+2025-08-06 11:31:00.651274 | Roast | Input: king | Output: You're the sparkle in a freshly compiled program. ✨
+2025-08-06 11:31:12.579819 | Roast | Input: king | Output: You're like a framework with zero bugs — mythical. 🦄
+2025-08-06 11:31:24.004367 | Roast | Input: puffy | Output: You're the main character... in a debugging tragedy. 🎭
+2025-08-06 11:31:43.187206 | Roast | Input: puffy | Output: You said: *puffy*... and still thought you’d escape a roast? 😏
+2025-08-06 11:31:47.356271 | Roast | Input: puffy | Output: You said: *puffy*... and still thought you’d escape a roast? 😏
+2025-08-06 11:31:50.327149 | Roast | Input: Why is AI so weird | Output: You said: *Why is AI so weird*... and still thought you’d escape a roast? 😏
